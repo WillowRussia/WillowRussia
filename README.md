@@ -1,11 +1,40 @@
-<h1 align="center">Hi there, I'm <a href="https://t.me/CaS1E" target="_blank">Ilya</a> 
+<h1 align="center">Hi there, I'm <a href="https://t.me/IlyaVostrov" target="_blank">Ilya</a> 
 </h1>
 
 <h3 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2791FE&center=true&vCenter=true&width=435&lines=%D0%9Cobile+developer%2C+ITMO+student" alt="Typing SVG" /></a></h3>
 
-I'm an iOS mobile developer, but I'm getting started with Flutter. Now I'm developing my [Flicker](https://github.com/WillowRussia/Flicker) project, for saving the most precious memories. Before that, I worked on [KuzbassTour](https://github.com/WillowRussia/KuzbassTour) to improve tourism in my area, but I was not allocated money to continue the project.
-I also participated in a bootcamp from Yandex, where I developed a [MarkdownEditor](https://github.com/WillowRussia/MarkdownEditor).  
-Now I decided to start a new project. It is a mobile reader that combines UIKit and SwiftUI. And it is called [Readly](https://github.com/WillowRussia/Readly).
+Hi there! I'm an iOS Developer focused on building scalable and polished mobile applications.
+
+### 🚀 Current Flagship Project
+
+**[Readly](https://github.com/WillowRussia/Readly)** — A comprehensive tracker for books, manga, and movies.
+This project demonstrates a modern approach to iOS development by bridging **UIKit** and **SwiftUI**:
+- **Architecture:** Built with **MVP + Clean Architecture** to ensure separation of concerns and testability.
+- **UI:** Hybrid interface using **UIKit** for complex navigation and **SwiftUI** for reactive components.
+- **Core Tech:** Uses **Core Data** for persistent storage, and custom **NetworkManagers** for API interactions.
+- **Features:** Includes Lottie animations for a delightful UX and a modular code structure.
+
+---
+
+### 🛠 iOS Development Journey
+
+I have experience building diverse applications, from utilities to social tools:
+
+- **[MarkdownEditor](https://github.com/WillowRussia/MarkdownEditor)** (Yandex Bootcamp)
+  A robust text editor featuring syntax highlighting and live preview. This project honed my skills in text processing and file management on iOS.
+
+- **[Flicker](https://github.com/WillowRussia/Flicker)**
+  A memory-keeping application focused on media handling and clean UI, written entirely in Swift.
+
+- **[KuzbassTour](https://github.com/WillowRussia/KuzbassTour)**
+  A regional tourism guide app aimed at helping travelers discover local attractions.
+
+---
+
+### 🌱 Experiments
+
+I'm always learning new things. Currently, I'm exploring **Flutter** to understand cross-platform development paradigms alongside my main Swift stack.
+
 
 <h2 align="center" style="font-weight: bold; font-family: Ubuntu">
     Technology Stack
